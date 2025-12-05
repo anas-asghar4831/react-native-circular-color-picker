@@ -1,0 +1,48 @@
+{
+  "name": "react-native-circular-color-picker",
+  "version": "1.0.0",
+  "description": "A circular color picker component for React Native with SVG-based gradients and transparency support",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typescript": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "color-picker",
+    "circular",
+    "svg",
+    "hsv",
+    "hsl",
+    "rgb",
+    "opacity",
+    "transparency",
+    "reanimated",
+    "gesture-handler"
+  ],
+  "author": "haider",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haider/react-native-circular-color-picker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haider/react-native-circular-color-picker/issues"
+  },
+  "homepage": "https://github.com/haider/react-native-circular-color-picker#readme",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-native": ">=0.64.0",
+    "react-native-gesture-handler": ">=2.0.0",
+    "react-native-reanimated": ">=3.0.0",
+    "react-native-svg": ">=13.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "*",
+    "@types/react-native": "*",
+    "typescript": "^5.0.0"
+  }
+}
